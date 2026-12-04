@@ -1,1 +1,1 @@
-# Scripture-Mastery
+# scripture-mastery
